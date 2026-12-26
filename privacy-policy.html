@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Guardian 360 — Privacy Policy</title>
+<style>
+  :root { --navy:#0a1628; --navy2:#11223c; --blue:#2e7dff; --text:#e8eefc; --muted:#a8bad2; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--navy); color:var(--text);
+         font:16px/1.65 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:48px 22px 80px; }
+  h1 { font-size:32px; line-height:1.2; margin:0 0 6px; }
+  .sub { color:var(--blue); font-weight:600; margin-bottom:8px; }
+  .updated { color:var(--muted); font-size:14px; margin-bottom:36px; }
+  h2 { font-size:21px; margin:38px 0 10px; }
+  h3 { font-size:17px; margin:22px 0 6px; color:var(--blue); }
+  ul { padding-left:22px; }
+  li { margin:6px 0; }
+  table { width:100%; border-collapse:collapse; margin:14px 0; font-size:15px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid #24395c; vertical-align:top; }
+  th { color:var(--blue); font-weight:600; }
+  .card { background:var(--navy2); border-radius:14px; padding:18px 20px; margin:18px 0; }
+  a { color:var(--blue); }
+  footer { margin-top:52px; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Privacy Policy</h1>
+  <div class="sub">Family Guardian 360</div>
+  <div class="updated">Last updated: 23 December 2026</div>
+
+  <div class="card">
+    <strong>The short version.</strong> Family Guardian 360 shares your location
+    only with the people you invite into your own family circle. Nobody can see
+    you without your consent. There is no hidden tracking, we do not sell data,
+    and you can stop sharing or delete everything at any time.
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>
+    Family Guardian 360 is a private, family-operated application. The person who
+    publishes it is the data controller for the accounts created in it. Contact:
+    <a href="mailto:chriscourroux2026@gmail.com">chriscourroux2026@gmail.com</a>.
+  </p>
+
+  <h2>2. What we collect, and why</h2>
+  <table>
+    <tr><th>Data</th><th>Why we need it</th><th>Kept for</th></tr>
+    <tr>
+      <td>Email address and password</td>
+      <td>To create and sign in to your account. Passwords are stored only as
+          salted hashes by our authentication provider; we never see them.</td>
+      <td>Until you delete your account</td>
+    </tr>
+    <tr>
+      <td>Display name and colour</td>
+      <td>So family members can tell each other apart on the map.</td>
+      <td>Until you delete your account</td>
+    </tr>
+    <tr>
+      <td>Precise location, GPS accuracy, timestamp and battery level</td>
+      <td>To show your position to your family circle and to detect arrivals and
+          departures at places you saved. Collected only while you have sharing
+          switched on.</td>
+      <td>Latest position until replaced; history for the retention period you
+          choose (7 days by default, 30 days maximum)</td>
+    </tr>
+    <tr>
+      <td>Trips and driving events: distance, duration, speed samples, hard
+          braking, rapid acceleration</td>
+      <td>To produce your driving reports and safety score.</td>
+      <td>Same retention period as location history</td>
+    </tr>
+    <tr>
+      <td>Saved places and arrival/departure events</td>
+      <td>To send the arrival and departure alerts you asked for.</td>
+      <td>Until you delete the place or your account</td>
+    </tr>
+    <tr>
+      <td>Messages you send in your family circle</td>
+      <td>To deliver them to your circle.</td>
+      <td>Until you delete them or your account</td>
+    </tr>
+    <tr>
+      <td>Emergency events, including the peak impact force measured by the
+          phone's motion sensors</td>
+      <td>To alert your chosen contacts and to show your emergency history.</td>
+      <td>Until you delete your account</td>
+    </tr>
+    <tr>
+      <td>Device push token and platform name</td>
+      <td>To deliver notifications to the right phone.</td>
+      <td>Until the token is replaced or you sign out</td>
+    </tr>
+  </table>
+
+  <p>
+    We do not collect contacts, photos, calendar data, advertising identifiers,
+    or health records. We do not use advertising or analytics SDKs.
+  </p>
+
+  <h3>Sensors used on the device</h3>
+  <p>
+    The accelerometer and gyroscope are read while the app is running to detect
+    trip starts and possible impacts. The raw sensor stream is processed on your
+    phone and is not uploaded. For an emergency event, only the peak acceleration
+    value and the event time are stored, so family members can judge how serious
+    it was.
+  </p>
+
+  <h2>3. Who can see your data</h2>
+  <ul>
+    <li><strong>Your family circle members</strong> see what you choose to share:
+        your live position while sharing is on, your name, recent trips and
+        driving score, arrival and departure events, and messages you send.</li>
+    <li><strong>Nobody else.</strong> There is no public profile, no search, and
+        no way to follow someone without an invitation they accept.</li>
+    <li><strong>Service providers</strong> process data on our behalf, listed
+        below. They do not use it for their own purposes.</li>
+  </ul>
+
+  <h2>4. Service providers</h2>
+  <table>
+    <tr><th>Provider</th><th>What it handles</th></tr>
+    <tr>
+      <td>Supabase</td>
+      <td>Database and authentication hosting. All traffic is encrypted with TLS
+          and stored with row-level security, so one family's data is
+          inaccessible to another.</td>
+    </tr>
+    <tr>
+      <td>Google Firebase Cloud Messaging</td>
+      <td>Delivers push notifications. Receives a device token and the
+          notification text, never your coordinates.</td>
+    </tr>
+    <tr>
+      <td>OpenStreetMap Foundation</td>
+      <td>Supplies map images. Receives the map tiles requested, which reveal an
+          approximate area, plus your IP address.</td>
+    </tr>
+  </table>
+
+  <h2>5. What we never do</h2>
+  <ul>
+    <li>We never share your location without your consent being recorded.</li>
+    <li>We never hide that location sharing is active: a notification and an
+        in-app indicator are always shown.</li>
+    <li>We never sell data or share it with advertisers or data brokers.</li>
+    <li>We never claim to contact emergency services. The app notifies the
+        contacts you chose; dialling emergency services is always your action.</li>
+  </ul>
+
+  <h2>6. Your control</h2>
+  <ul>
+    <li><strong>Pause sharing</strong> at any time; the stored position is
+        removed immediately.</li>
+    <li><strong>Choose retention</strong> between 7 and 30 days; older history is
+        deleted automatically.</li>
+    <li><strong>Delete your history</strong> yourself, without deleting the
+        account.</li>
+    <li><strong>Export your data</strong> from Settings.</li>
+    <li><strong>Delete your account</strong> in Settings, or by following the
+        instructions at
+        <a href="./delete-account.html">the account deletion page</a>. Deletion
+        removes your profile, positions, history, trips, messages and tokens.</li>
+  </ul>
+
+  <h2>7. Children</h2>
+  <p>
+    Accounts are for people aged 13 and over. A parent or guardian manages the
+    account of a younger family member, and the younger member's location is
+    shared only inside that family circle and only with recorded consent. We do
+    not knowingly collect data from children under 13 outside such a supervised
+    family account.
+  </p>
+
+  <h2>8. Security</h2>
+  <p>
+    All network traffic uses TLS. Database access requires an authenticated
+    session and is restricted by row-level security policies. Sessions are held in
+    the device's encrypted storage. The app also keeps a copy of your family's
+    most recent positions (for up to 12 hours) and your circle list (for up to
+    2 days) in that same encrypted storage, so a network outage shows the last
+    known state instead of an empty map. That copy is deleted when you sign out or delete your
+    account, and a member who stops sharing is removed from it as soon as the app
+    can reach the server. No system is
+    perfectly secure, and this app is not a substitute for emergency services.
+  </p>
+
+  <h2>9. Changes</h2>
+  <p>
+    If this policy changes materially, the app will show a notice before the
+    change takes effect, and the date at the top of this page will change.
+  </p>
+
+  <footer>
+    Family Guardian 360 · contact
+    <a href="mailto:chriscourroux2026@gmail.com">chriscourroux2026@gmail.com</a>
+  </footer>
+</div>
+</body>
+</html>
